@@ -1,6 +1,6 @@
 <svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Wilson Wang / 王文轩</title>
-  <desc id="desc">A colorful editorial profile poster for Wilson Wang, an undergraduate in the ACM Honor Class at Shanghai Jiao Tong University.</desc>
+  <desc id="desc">Wilson Wang, a second-year undergraduate in the ACM Honors Class at Shanghai Jiao Tong University, interested in computer architecture and currently working on CPU and compiler projects.</desc>
   <defs>
     <pattern id="paper-grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" stroke="#18332C" stroke-opacity="0.055"/>
@@ -23,7 +23,7 @@
     <rect x="44" y="167" width="468" height="103" fill="#2856C7"/>
     <text x="58" y="249" fill="#FFFDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="86" font-weight="800" letter-spacing="-3">Wang</text>
 
-    <text x="58" y="310" fill="#17332C" font-family="Noto Sans CJK SC, sans-serif" font-size="21">上海交通大学 · ACM Honor Class · 2025</text>
+    <text x="58" y="310" fill="#17332C" font-family="Noto Sans CJK SC, sans-serif" font-size="21">上海交通大学 · ACM 班 · 2025 级</text>
     <text x="58" y="356" fill="#5B6863" font-family="DejaVu Sans Mono, monospace" font-size="13">wilsonwang621.github.io</text>
 
     <rect x="730" y="70" width="400" height="252" rx="8" fill="#17332C"/>
@@ -31,20 +31,20 @@
 
     <g font-family="DejaVu Sans, Arial, sans-serif" font-size="19" font-weight="650">
       <circle cx="776" cy="150" r="7" fill="#EF6548"/>
-      <text x="799" y="157" fill="#FFFDF8">Computer architecture</text>
+      <text x="799" y="157" fill="#FFFDF8">RISC-V CPU design</text>
       <circle cx="776" cy="193" r="7" fill="#F3C94F"/>
-      <text x="799" y="200" fill="#FFFDF8">CUDA &amp; GPU computing</text>
+      <text x="799" y="200" fill="#FFFDF8">Compiler frontend</text>
       <circle cx="776" cy="236" r="7" fill="#27A88A"/>
-      <text x="799" y="243" fill="#FFFDF8">Algorithms &amp; optimization</text>
+      <text x="799" y="243" fill="#FFFDF8">Optimization</text>
       <circle cx="776" cy="279" r="7" fill="#7A9BFF"/>
-      <text x="799" y="286" fill="#FFFDF8">Interactive visual work</text>
+      <text x="799" y="286" fill="#FFFDF8">Probability theory</text>
     </g>
 
     <g fill="#17332C" font-family="DejaVu Sans Mono, monospace" font-size="12" font-weight="700" letter-spacing="1.2">
       <text x="756" y="350">C++</text>
-      <text x="830" y="350">CUDA</text>
-      <text x="920" y="350">PYTHON</text>
-      <text x="1028" y="350">TYPESCRIPT</text>
+      <text x="830" y="350">CHISEL</text>
+      <text x="936" y="350">VERILOG</text>
+      <text x="1054" y="350">CUDA</text>
     </g>
   </g>
   <rect x="1" y="1" width="1198" height="398" rx="17" stroke="#17332C" stroke-opacity="0.35" stroke-width="2"/>
