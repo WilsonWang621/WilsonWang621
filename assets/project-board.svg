@@ -1,6 +1,6 @@
 <svg width="1200" height="420" viewBox="0 0 1200 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Selected projects by Wenxuan Wang</title>
-  <desc id="desc">Five project cards for ParaRisc, RxCompiler, CUDA Playground, RISC-V CPU Simulator, and Raft-2026. ParaRisc and RxCompiler are in progress.</desc>
+  <desc id="desc">Five project cards for RISC-V CPU, RxCompiler, CUDA Playground, RISC-V CPU Simulator, and Raft-2026. The CPU project includes Chisel and Verilog implementations.</desc>
   <defs>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M30 0H0V30" stroke="#F9FAF6" stroke-opacity="0.055"/>
@@ -21,11 +21,11 @@
     <g transform="translate(42 124)">
       <rect width="208" height="228" rx="8" fill="#2856C7"/>
       <text x="18" y="32" fill="#DDE4FF" font-family="DejaVu Sans Mono, monospace" font-size="11" font-weight="700">01 / ARCH</text>
-      <text x="18" y="72" fill="#FFFDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="750">ParaRisc</text>
+      <text x="18" y="72" fill="#FFFDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="750">RISC-V</text>
       <text x="18" y="100" fill="#FFFDF8" font-family="DejaVu Sans, Arial, sans-serif" font-size="23" font-weight="750">CPU</text>
       <path d="M18 136H70L88 118L108 158L130 132H190" stroke="#F3C94F" stroke-width="4" stroke-linejoin="round"/>
       <text x="18" y="184" fill="#EAF0FF" font-family="DejaVu Sans Mono, monospace" font-size="11">Chisel · Verilog</text>
-      <text x="18" y="207" fill="#EAF0FF" font-family="DejaVu Sans Mono, monospace" font-size="11">RV32IM · in progress</text>
+      <text x="18" y="207" fill="#EAF0FF" font-family="DejaVu Sans Mono, monospace" font-size="11">RV32IM · out-of-order</text>
     </g>
 
     <g transform="translate(266 124)">

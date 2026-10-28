@@ -1,6 +1,6 @@
 <svg width="1200" height="400" viewBox="0 0 1200 400" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
   <title id="title">Wilson Wang / 王文轩</title>
-  <desc id="desc">Wilson Wang, a second-year undergraduate in the ACM Honors Class at Shanghai Jiao Tong University, interested in computer architecture and currently working on CPU and compiler projects.</desc>
+  <desc id="desc">Wilson Wang, a second-year undergraduate in the ACM Honors Class at Shanghai Jiao Tong University, interested in computer architecture, RISC-V CPU design, verification, and performance optimization.</desc>
   <defs>
     <pattern id="paper-grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" stroke="#18332C" stroke-opacity="0.055"/>
