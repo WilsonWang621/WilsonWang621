@@ -25,7 +25,7 @@ I'm also studying optimization and probability theory in preparation for AI rese
 
 | Project | What I worked on |
 | --- | --- |
-| [ParaRISC CPU](https://github.com/WilsonWang621/CPU) | Our single-issue and configurable multi-issue Chisel cores both passed all 19 correctness tests at memory latencies of 10 and 20 cycles. |
+| [ParaRISC CPU](https://github.com/Team-Homework/ParaRISC) | Our single-issue and configurable multi-issue Chisel cores both passed all 19 correctness tests at memory latencies of 10 and 20 cycles. |
 | [RxCompiler](https://github.com/WilsonWang621/RxCompiler) | I added register allocation across function calls and scalar `mem2reg`. Across [13 benchmarks and 39 inputs](https://github.com/WilsonWang621/RxCompiler/blob/main/benchmarks/README.md), the v4 backend used **53.01%** fewer simulated cycles in total than v2. |
 | [CUDA Playground](https://github.com/WilsonWang621/CUDA-playground) | I explored how CUDA kernels reuse data in tiled matrix multiplication, online softmax, and fused attention. |
 | [Tomasulo Simulator](https://github.com/WilsonWang621/RISC-V-CPU-Simulator) | I used my C++17 RV32I simulator to compare bimodal, GShare, and tournament predictors on 41 million conditional branches. |
