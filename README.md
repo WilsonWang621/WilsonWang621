@@ -13,7 +13,7 @@
 
 Hi, I'm **Wenxuan (Wilson) Wang**, a second-year computer science student in the ACM Honors Class at Zhiyuan College, Shanghai Jiao Tong University.
 
-I'm interested in computer architecture and compilers. I wrote [RxCompiler](https://github.com/WilsonWang621/RxCompiler) in C++17 to compile programs written in Rx, a Rust-like language. It checks types and generates LLVM IR or RV32IM assembly. A teammate and I are building an [out-of-order RISC-V CPU](https://wilsonwang621.github.io/CPU/) in Chisel that implements the same instruction set.
+I'm interested in computer architecture and compilers. I wrote [RxCompiler](https://github.com/WilsonWang621/RxCompiler) in C++17 to compile programs written in Rx, a Rust-like language. It checks types and generates LLVM IR or RV32IM assembly. A teammate and I built [ParaRISC](https://wilsonwang621.github.io/CPU/), an out-of-order RV32IM processor in Chisel that can issue up to three instructions per cycle.
 
 I'm also studying optimization and probability theory in preparation for AI research. In my free time, I run and play basketball, football, and tennis.
 
@@ -25,7 +25,7 @@ I'm also studying optimization and probability theory in preparation for AI rese
 
 | Project | What I worked on |
 | --- | --- |
-| [ParaRISC CPU](https://github.com/Team-Homework/ParaRISC) | Our single-issue and configurable multi-issue Chisel cores both passed all 19 correctness tests at memory latencies of 10 and 20 cycles. |
+| [ParaRISC CPU](https://github.com/Team-Homework/ParaRISC) | I built the dual-fetch front end and integrated the non-blocking data cache. In [simulation](https://github.com/Team-Homework/ParaRISC/blob/main/docs/modules/memory-results.md), our core passed all 19 correctness tests and achieved a geometric mean of **1.1212 instructions per cycle** across six benchmarks. |
 | [RxCompiler](https://github.com/WilsonWang621/RxCompiler) | I added register allocation across function calls and scalar `mem2reg`. Across [13 benchmarks and 39 inputs](https://github.com/WilsonWang621/RxCompiler/blob/main/benchmarks/README.md), the v4 backend used **53.01%** fewer simulated cycles in total than v2. |
 | [CUDA Playground](https://github.com/WilsonWang621/CUDA-playground) | I explored how CUDA kernels reuse data in tiled matrix multiplication, online softmax, and fused attention. |
 | [Tomasulo Simulator](https://github.com/WilsonWang621/RISC-V-CPU-Simulator) | I used my C++17 RV32I simulator to compare bimodal, GShare, and tournament predictors on 41 million conditional branches. |
